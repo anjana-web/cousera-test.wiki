@@ -1,2 +1,2 @@
 #Welcome to the cousera-test wiki!
-Hai couserea
+Hai cousera
